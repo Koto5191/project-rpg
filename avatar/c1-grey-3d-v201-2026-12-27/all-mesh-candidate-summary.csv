@@ -1,0 +1,12 @@
+metric,value
+faces,37574
+aabb_candidates,335765
+main_main,174043
+main_nonmain,9433
+nonmain_nonmain,152289
+index_shared_not_fully_classified,232343
+coordinate_only_classified_point_only,47536
+no_common_coordinate_unclassified,55886
+main_main_no_common_coordinate,30020
+main_nonmain_no_common_coordinate,9433
+nonmain_nonmain_no_common_coordinate,16433
