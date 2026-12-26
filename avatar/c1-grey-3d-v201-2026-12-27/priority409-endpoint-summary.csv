@@ -1,0 +1,14 @@
+component_pair,pattern,pairs
+face_face,edge/edge;edge/edge,5
+face_face,edge/face_interior;edge/face_interior,2
+face_face,edge/face_interior;face_interior/edge,8
+face_face,face_interior/edge;edge/face_interior,12
+face_face,face_interior/edge;face_interior/edge,18
+foot_a_leg_a,edge/face_interior;edge/face_interior,18
+foot_a_leg_a,edge/face_interior;face_interior/edge,47
+foot_a_leg_a,face_interior/edge;edge/face_interior,49
+foot_a_leg_a,face_interior/edge;face_interior/edge,70
+foot_b_leg_b,edge/face_interior;edge/face_interior,22
+foot_b_leg_b,edge/face_interior;face_interior/edge,45
+foot_b_leg_b,face_interior/edge;edge/face_interior,43
+foot_b_leg_b,face_interior/edge;face_interior/edge,70

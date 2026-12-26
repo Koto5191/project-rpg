@@ -1,0 +1,11 @@
+face_component,boundary_edge_count,boundary_vertex_count,directed_cycle_count,boundary_components,boundary_component_count,closed_boundary_components,direction_state_distribution
+1,66,66,2,1:33;2:33,2,1;2,in_1_out_1:66
+2,66,66,2,3:33;4:33,2,3;4,in_1_out_1:66
+3,116,116,2,5:57;6:59,2,5;6,in_1_out_1:116
+4,114,114,2,7:57;8:57,2,7;8,in_1_out_1:114
+5,6,6,1,9:6,1,9,in_1_out_1:6
+6,6,6,1,10:6,1,10,in_1_out_1:6
+7,14,14,2,11:10;12:4,2,11;12,in_1_out_1:14
+8,14,14,2,13:10;14:4,2,13;14,in_1_out_1:14
+9,7,7,1,15:7,1,15,in_1_out_1:7
+10,7,7,1,16:7,1,16,in_1_out_1:7

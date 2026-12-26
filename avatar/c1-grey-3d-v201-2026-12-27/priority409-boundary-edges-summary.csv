@@ -1,0 +1,13 @@
+item,value
+checked_faces,412
+shared_edges,410
+boundary_occurrences,416
+unique_boundary_edges,416
+checked_count_distribution,1:416
+all_count_distribution,2:416
+boundary_vertices,416
+vertex_degree_distribution,2:416
+blocks,18
+articulations,8
+block_pairs,153
+edges,410

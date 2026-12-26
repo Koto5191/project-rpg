@@ -1,0 +1,11 @@
+metric,value
+boundary_edges,416
+boundary_vertices,416
+boundary_components,16
+face_components,10
+directed_cycles,16
+face_component_vertex_rows,416
+blocks,18
+articulations,8
+block_pairs,153
+edges,410

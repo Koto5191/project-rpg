@@ -1,0 +1,13 @@
+metric,value
+checked_faces,412
+edge_occurrences,1236
+boundary_edge_occurrences,416
+shared_edge_occurrences,820
+faces_with_0_boundary_edges,2
+faces_with_1_boundary_edge,404
+faces_with_2_boundary_edges,6
+faces_with_3_boundary_edges,0
+blocks,18
+articulations,8
+block_pairs,153
+edges,410

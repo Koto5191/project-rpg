@@ -1,0 +1,7 @@
+item,value
+nodes,20
+edges,10
+contracted_components,10
+tree_components,10
+max_degree,2
+max_diameter,4

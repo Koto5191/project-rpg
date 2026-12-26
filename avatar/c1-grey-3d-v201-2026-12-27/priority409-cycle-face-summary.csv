@@ -1,0 +1,12 @@
+metric,value
+boundary_edges,416
+directed_cycles,16
+checked_faces_with_boundary_edges,410
+faces_in_multiple_cycles,0
+face_components,10
+cycle_face_rows,16
+face_rows,410
+blocks,18
+articulations,8
+block_pairs,153
+edges,410
