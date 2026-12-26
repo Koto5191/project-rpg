@@ -1,0 +1,11 @@
+item,value
+boundary_edges,416
+boundary_vertices,416
+components,16
+component_edge_counts,33;33;33;33;57;59;57;57;6;6;10;4;10;4;7;7
+component_vertex_counts,33;33;33;33;57;59;57;57;6;6;10;4;10;4;7;7
+degree_distribution,2:416
+blocks,18
+articulations,8
+block_pairs,153
+edges,410

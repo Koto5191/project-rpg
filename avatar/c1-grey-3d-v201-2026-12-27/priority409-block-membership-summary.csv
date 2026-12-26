@@ -1,0 +1,13 @@
+item,value
+blocks,18
+vertices,412
+vertices_in_1_block,404
+vertices_in_2_blocks,8
+vertices_in_3_or_more_blocks,0
+articulations,8
+shared_vertices_are_articulations,8
+block_pairs,153
+pairs_sharing_non_articulation,0
+edges,410
+edges_in_1_block,410
+edges_not_contained,0
