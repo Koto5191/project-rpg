@@ -1,0 +1,14 @@
+metric,value
+vertices,418
+boundary_cycles,16
+face_components,10
+vertices_in_cycles,416
+vertices_without_cycle,2
+boundary_degree_zero_vertices,2
+cycle_vertex_counts,33;33;33;33;57;59;57;57;6;6;10;4;10;4;7;7
+face_component_vertex_counts,66;66;116;114;7;7;14;14;7;7
+duplicate_cycle_vertices,0
+blocks,18
+articulations,8
+block_pairs,153
+edges,410

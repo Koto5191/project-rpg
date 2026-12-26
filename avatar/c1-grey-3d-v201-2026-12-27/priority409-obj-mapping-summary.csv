@@ -1,0 +1,13 @@
+item,value
+obj_faces,37574
+v169_face_ids,412
+graph_vertices,412
+vertices_out_of_obj_range,0
+vertices_missing_from_v169,0
+v169_ids_out_of_obj_range,0
+duplicate_vertices,0
+edges,410
+edges_with_endpoint_out_of_range,0
+blocks,18
+articulations,8
+block_pairs,153
