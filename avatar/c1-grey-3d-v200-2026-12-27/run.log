@@ -1,0 +1,1056 @@
+C1 grey 3D v200 formal reproduction run
+date: 2026-12-27 04:08:11 JST
+python: Python 3.12.3
+numpy: 1.26.4
+folder: c1-grey-3d-v200-2026-12-27
+
+[1/112] python3 detail1007.py
+detail1007 regenerated 1007
+exit_code: 0
+
+[2/112] python3 detail927.py
+detail927 regenerated 927
+exit_code: 0
+
+[3/112] python3 detail409.py
+detail409 815 boundary 7
+exit_code: 0
+
+[4/112] python3 aggregate409.py
+aggregate regenerated 409
+exit_code: 0
+
+[5/112] python3 check_cross.py
+cross candidates 439802 hits 1031 [(52, 28619), (65, 28619), (75, 28617), (75, 28618), (75, 28619), (77, 28616), (77, 28617), (81, 28615), (86, 28617), (89, 28615), (89, 28616), (1686, 28686), (1687, 28686), (1687, 28687), (1687, 28688), (1701, 28690), (1701, 28691), (1701, 28692), (1702, 28688), (1702, 28689)]
+exit_code: 0
+
+[6/112] python3 sweep_check.py
+sweep candidates 9433 hits 1031
+match 1031 missing 0 extra 0
+MATCH
+exit_code: 0
+
+[7/112] python3 sat_check.py
+sat candidates 9433 hits 1031
+exit_code: 0
+
+[8/112] python3 independent_check.py
+independent rows 1440
+exit_code: 0
+
+[9/112] python3 aabb.py
+Counter({('main-main', True): 144023, ('nonmain-nonmain', True): 88320, ('nonmain-nonmain', False): 63969, ('main-main', False): 30020, ('main-nonmain', False): 9433})
+exit_code: 0
+
+[10/112] python3 shared_pairs.py
+37574 232343 Counter({1: 176318, 2: 56025})
+exit_code: 0
+
+[11/112] python3 shared_coordinate_audit.py
+vertices 19125
+faces 37574
+unique_exact_coordinates 18489
+coordinate_shared_pairs 279879
+coordinate_shared_common_1 223198
+coordinate_shared_common_2 56681
+coordinate_shared_common_3 0
+index_shared_pairs 232343
+index_shared_common_1 176318
+index_shared_common_2 56025
+index_shared_common_3 0
+coordinate_only_pairs 47536
+coordinate_only_common_1 47536
+coordinate_only_common_2 0
+coordinate_only_common_3 0
+index_shared_not_coordinate_shared 0
+duplicate_coordinate_degenerate_faces 656
+geometric_zero_area_faces 656
+geometric_zero_area_without_duplicate_coordinate 0
+exit_code: 0
+
+[12/112] python3 shared_coordinate_audit_check.py
+independent_coordinate_shared_pairs 279879
+independent_index_shared_pairs 232343
+independent_coordinate_only_pairs 47536
+duplicate_coordinate_degenerate_faces 656
+geometric_zero_area_faces 656
+missing 0 extra 0 value_mismatches 0
+coordinate_only_missing 0 coordinate_only_extra 0 coordinate_only_value_mismatches 0
+duplicate_rows 0 duplicate_coordinate_only_rows 0
+MATCH
+exit_code: 0
+
+[13/112] python3 coordinate_only_classification.py
+coordinate_only_pairs 47536
+point_only 47536
+segment_overlap 0
+area_overlap 0
+unresolved 0
+segment_segment 11720
+segment_triangle 12048
+triangle_segment 12048
+triangle_triangle 11720
+main_main 0
+main_nonmain 0
+nonmain_main 0
+nonmain_nonmain 47536
+coplanar_or_collinear 0
+not_coplanar_or_collinear 47536
+exit_code: 0
+
+[14/112] python3 coordinate_only_classification_check.py
+independent_pairs 47536
+independent_point_only 47536
+independent_segment_overlap 0
+independent_area_overlap 0
+independent_unresolved 0
+missing 0 extra 0 mismatches 0
+duplicate_rows 0
+MATCH
+exit_code: 0
+
+[15/112] python3 all_mesh_candidates.py
+faces 37574
+aabb_candidates 335765
+main_main 174043
+main_nonmain 9433
+nonmain_nonmain 152289
+index_shared_not_fully_classified 232343
+coordinate_only_classified_point_only 47536
+no_common_coordinate_unclassified 55886
+main_main_no_common_coordinate 30020
+main_nonmain_no_common_coordinate 9433
+nonmain_nonmain_no_common_coordinate 16433
+exit_code: 0
+
+[16/112] python3 all_mesh_candidates_check.py
+independent_aabb_candidates 335765
+independent_no_common_coordinate_unclassified 55886
+missing 0 extra 0 mismatches 0
+existing_missing 0 existing_extra 0 existing_mismatches 0
+duplicate_rows 0 existing_duplicate_rows 0
+MATCH
+exit_code: 0
+
+[17/112] python3 remaining_candidates_classification.py
+remaining_candidate_pairs 288229
+no_intersection 54425
+point_only 175664
+segment_overlap 58140
+area_overlap 0
+unresolved 0
+segment_segment 656
+segment_triangle 1768
+triangle_segment 1832
+triangle_triangle 283973
+main_main 174043
+main_nonmain 9433
+nonmain_main 0
+nonmain_nonmain 104753
+coplanar_or_collinear 5803
+not_coplanar_or_collinear 282426
+degenerate_involved 4256
+degenerate_not_involved 283973
+prior_status_classification:index_shared_not_fully_classified:point_only 175652
+prior_status_classification:index_shared_not_fully_classified:segment_overlap 56691
+prior_status_classification:no_common_coordinate_unclassified:no_intersection 54425
+prior_status_classification:no_common_coordinate_unclassified:point_only 12
+prior_status_classification:no_common_coordinate_unclassified:segment_overlap 1449
+region_classification:main-main:no_intersection 30011
+region_classification:main-main:point_only 110406
+region_classification:main-main:segment_overlap 33626
+region_classification:main-nonmain:no_intersection 8402
+region_classification:main-nonmain:segment_overlap 1031
+region_classification:nonmain-nonmain:no_intersection 16012
+region_classification:nonmain-nonmain:point_only 65258
+region_classification:nonmain-nonmain:segment_overlap 23483
+exit_code: 0
+
+[18/112] python3 remaining_candidates_classification_check.py
+independent_pairs 288229
+independent_no_intersection 54425
+independent_point_only 175664
+independent_segment_overlap 58140
+independent_area_overlap 0
+independent_unresolved 0
+missing 0 extra 0 mismatches 0
+duplicate_rows 0
+MATCH
+exit_code: 0
+
+[19/112] python3 segment_overlap_cause.py
+segment_overlap_pairs 58140
+ordinary_shared_edge 56025
+nonordinary_segment_overlap 2115
+shared1_two_coordinates 656
+shared1_one_coordinate 10
+no_common_coordinate 1449
+other 0
+nonordinary_clusters 41
+exit_code: 0
+
+[20/112] python3 segment_overlap_cause_check.py
+independent_segment_overlap_pairs 58140
+independent_nonordinary_clusters 41
+missing 0 extra 0 mismatches 0
+duplicate_rows 0
+MATCH
+exit_code: 0
+
+[21/112] python3 cluster_geometry.py
+nonordinary_pairs 2115
+clusters 41
+priority_409_pairs 409
+priority_409_foot_leg 364
+priority_409_face_face 45
+exit_code: 0
+
+[22/112] python3 cluster_geometry_check.py
+independent_clusters 41
+independent_nonordinary_pairs 2115
+intersection_point_count_distribution {2: 2115}
+pairs_with_vertex_endpoint 666
+priority_409_pairs 409
+priority_409_foot_leg 364
+priority_409_face_face 45
+missing 0 extra 0 mismatches 0
+duplicate_rows 0
+MATCH
+exit_code: 0
+
+[23/112] python3 segment_length_direction.py
+segments 2115
+clusters 41
+length_min 0.000005947
+length_max 0.116454871
+length_mean 0.013180923
+length_median 0.005000992
+priority_409_foot_leg 364 0.004935759
+priority_409_face_face 45 0.001801346
+exit_code: 0
+
+[24/112] python3 segment_length_direction_check.py
+independent_clusters 41
+summary_missing 0 summary_extra 0 summary_mismatches 0
+summary_duplicate_rows 0
+priority_409_foot_leg 364 0.004935759
+priority_409_face_face 45 0.001801346
+independent_segments 2115
+missing 0 extra 0 mismatches 0
+duplicate_rows 0
+MATCH
+exit_code: 0
+
+[25/112] python3 priority409_endpoint.py
+priority_409_pairs 409
+priority_409_foot_leg 364
+priority_409_face_face 45
+face_face edge/edge;edge/edge 5
+face_face edge/face_interior;edge/face_interior 2
+face_face edge/face_interior;face_interior/edge 8
+face_face face_interior/edge;edge/face_interior 12
+face_face face_interior/edge;face_interior/edge 18
+foot_a_leg_a edge/face_interior;edge/face_interior 18
+foot_a_leg_a edge/face_interior;face_interior/edge 47
+foot_a_leg_a face_interior/edge;edge/face_interior 49
+foot_a_leg_a face_interior/edge;face_interior/edge 70
+foot_b_leg_b edge/face_interior;edge/face_interior 22
+foot_b_leg_b edge/face_interior;face_interior/edge 45
+foot_b_leg_b face_interior/edge;edge/face_interior 43
+foot_b_leg_b face_interior/edge;face_interior/edge 70
+exit_code: 0
+
+[26/112] python3 priority409_endpoint_check.py
+independent_priority_409_pairs 409
+missing 0 extra 0 mismatches 0
+duplicate_rows 0
+summary_missing 0 summary_extra 0 summary_mismatches 0
+summary_duplicate_rows 0
+MATCH
+exit_code: 0
+
+[27/112] python3 priority409_endpoint_exact.py
+priority_409_pairs 409
+endpoint_records 818
+face_face edge/edge;edge/edge 5
+face_face edge/face_interior;edge/face_interior 2
+face_face edge/face_interior;face_interior/edge 8
+face_face face_interior/edge;edge/face_interior 12
+face_face face_interior/edge;face_interior/edge 18
+foot_a_leg_a edge/face_interior;edge/face_interior 18
+foot_a_leg_a edge/face_interior;face_interior/edge 47
+foot_a_leg_a face_interior/edge;edge/face_interior 49
+foot_a_leg_a face_interior/edge;face_interior/edge 70
+foot_b_leg_b edge/face_interior;edge/face_interior 22
+foot_b_leg_b edge/face_interior;face_interior/edge 45
+foot_b_leg_b face_interior/edge;edge/face_interior 43
+foot_b_leg_b face_interior/edge;face_interior/edge 70
+exit_code: 0
+
+[28/112] python3 priority409_endpoint_exact_check.py
+independent_priority_409_pairs 409
+missing 0 extra 0 mismatches 0
+duplicate_rows 0
+summary_missing 0 summary_extra 0 summary_mismatches 0
+summary_duplicate_rows 0
+MATCH
+exit_code: 0
+
+[29/112] python3 priority409_connectivity.py
+priority_409_segments 409
+unique_endpoints 410
+connected_components 5
+degree_distribution 1:2;2:408
+shared_endpoints 408
+max_degree 2
+exit_code: 0
+
+[30/112] python3 priority409_connectivity_check.py
+independent_scopes 13
+missing 0 extra 0 mismatches 0
+duplicate_rows 0
+MATCH
+exit_code: 0
+
+[31/112] python3 priority409_traversal.py
+components 5
+traversed_segments 409
+unused_segments 0
+1 foot_a_leg_a 184 184 true
+2 face_face 20 20 true
+3 face_face 5 6 false
+4 foot_b_leg_b 180 180 true
+5 face_face 20 20 true
+exit_code: 0
+
+[32/112] python3 priority409_traversal_check.py
+independent_components 5
+missing 0 extra 0 mismatches 0
+duplicate_rows 0
+summary_missing 0 summary_extra 0 summary_mismatches 0
+summary_duplicate_rows 0
+MATCH
+exit_code: 0
+
+[33/112] python3 priority409_adjacency.py
+correspondence_rows 409
+adjacency_rows 408
+1 foot_a_leg_a 184 184 true shared_faces_1_shared_vertices_5_shared_edges_4:184
+2 face_face 20 20 true shared_faces_1_shared_vertices_5_shared_edges_4:20
+3 face_face 5 4 false shared_faces_0_shared_vertices_4_shared_edges_2:4
+4 foot_b_leg_b 180 180 true shared_faces_1_shared_vertices_5_shared_edges_4:180
+5 face_face 20 20 true shared_faces_1_shared_vertices_5_shared_edges_4:20
+exit_code: 0
+
+[34/112] python3 priority409_adjacency_check.py
+priority409-segment-face-correspondence.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-traversal-adjacency.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-traversal-adjacency-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[35/112] python3 priority409_shared_position.py
+adjacency_rows 408
+1 184 shared_edge:184
+2 20 shared_edge:20
+3 4 shared_edge:4
+4 180 shared_edge:180
+5 20 shared_edge:20
+exit_code: 0
+
+[36/112] python3 priority409_shared_position_check.py
+priority409-shared-position.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-shared-position-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[37/112] python3 priority409_edge_distribution.py
+adjacency_points 408
+edge_hits 412
+unique_edges 410
+points_per_edge 1:408;2:2
+duplicate_points 0
+at_start 0
+at_end 0
+exit_code: 0
+
+[38/112] python3 priority409_edge_distribution_check.py
+priority409-edge-distribution.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-edge-distribution-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+independent_edge_hits 412
+independent_unique_edges 410
+MATCH
+exit_code: 0
+
+[39/112] python3 priority409_point_edge.py
+adjacency_points 408
+edge_hits 412
+unique_edges 410
+points_by_edge_hit_count 1:404;2:4
+multi_point_edges 2
+exit_code: 0
+
+[40/112] python3 priority409_point_edge_check.py
+priority409-point-edge-correspondence.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-multi-point-edges.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-point-edge-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[41/112] python3 priority409_edge_faces.py
+adjacency_points 408
+two_edge_points 4
+classification_counts separate_triangle_faces:4;single_edge:404
+face_count_per_edge_hit 2:412
+exit_code: 0
+
+[42/112] python3 priority409_edge_faces_check.py
+priority409-edge-face-membership.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-two-edge-points.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-edge-face-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[43/112] python3 priority409_face_connections.py
+adjacency_points 408
+face_pair_rows 428
+four_point_face_pair_rows 24
+repeated_faces 408
+relation_counts disjoint:16;shared_edge:412
+exit_code: 0
+
+[44/112] python3 priority409_face_connections_check.py
+priority409-face-connections.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-four-point-face-pairs.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-repeated-faces.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-face-connection-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[45/112] python3 priority409_face_occurrences.py
+faces 412
+occurrences 824
+distribution 1:4;2:406;4:2
+occurrence_pairs 418
+exit_code: 0
+
+[46/112] python3 priority409_face_occurrences_check.py
+priority409-face-occurrences.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-face-occurrence-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-face-occurrence-pairs.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-face-occurrence-total.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[47/112] python3 priority409_face_barycentric.py
+occurrences 824
+classification_counts edge:824
+same_coordinate_pairs 0
+exit_code: 0
+
+[48/112] python3 priority409_face_barycentric_check.py
+priority409-face-barycentric.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-face-barycentric-pairs.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-face-barycentric-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[49/112] python3 priority409_adjacent_face_edges.py
+records 824
+unique_edges 410
+face_edge_pairs 418
+same_direction_counts false:824
+exit_code: 0
+
+[50/112] python3 priority409_adjacent_face_edges_check.py
+priority409-adjacent-face-edges.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-edge-record-groups.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-face-edge-pairs.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-adjacent-face-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[51/112] python3 priority409_pair_adjacent_relation.py
+pairs 418
+same_adjacent_counts false:414;true:4
+shared_match_counts false:4;true:414
+exit_code: 0
+
+[52/112] python3 priority409_pair_adjacent_relation_check.py
+priority409-pair-adjacent-relation.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-pair-adjacent-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[53/112] python3 priority409_face_graph.py
+pairs 418
+connections 836
+faces 412
+components 10
+degree_distribution 1:4;3:4;4:397;6:2;8:3;16:2
+exit_code: 0
+
+[54/112] python3 priority409_face_graph_check.py
+priority409-face-graph-connections.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-face-graph-components.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-face-graph-degrees.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-face-graph-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[55/112] python3 priority409_simple_graph.py
+connections 836
+simple_edges 410
+connection_count_distribution 1:4;2:400;4:4;8:2
+components 10
+exit_code: 0
+
+[56/112] python3 priority409_simple_graph_check.py
+priority409-simple-graph-edges.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-simple-graph-degrees.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-simple-graph-components.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-simple-graph-trace.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-simple-graph-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[57/112] python3 priority409_graph_structure.py
+components 10
+cycle_rank_total 8
+bridges 10
+articulation_points 8
+biconnected_components 18
+exit_code: 0
+
+[58/112] python3 priority409_graph_structure_check.py
+priority409-graph-structure-components.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-graph-bridges.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-graph-articulations.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-graph-biconnected.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-graph-edge-classification.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-graph-structure-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[59/112] python3 priority409_block_cut.py
+blocks 18
+articulation_points 8
+block_cut_connections 16
+bridges 10
+contracted_components 20
+exit_code: 0
+
+[60/112] python3 priority409_block_cut_check.py
+priority409-block-cut-articulations.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-block-cut-blocks.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-block-cut-connections.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-bridge-contracted-components.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-bridge-contracted-edges.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-block-cut-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[61/112] python3 priority409_contracted_graph.py
+nodes 20
+edges 10
+contracted_components 10
+tree_components 10
+exit_code: 0
+
+[62/112] python3 priority409_contracted_graph_check.py
+priority409-contracted-graph-nodes.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-contracted-graph-components.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-contracted-graph-bridges.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-contracted-graph-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[63/112] python3 priority409_block_cut_graph.py
+block_nodes 18
+articulation_nodes 8
+connection_edges 16
+components 10
+tree_components 10
+exit_code: 0
+
+[64/112] python3 priority409_block_cut_graph_check.py
+priority409-block-cut-graph-nodes.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-block-cut-graph-components.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-block-cut-bridge-blocks.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-block-cut-crosscheck.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-block-cut-graph-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[65/112] python3 priority409_block_internal.py
+blocks 18
+articulations 8
+connections 16
+bridge_blocks 10
+bridge_correspondences 10
+deletion_rows 420
+disconnected_deletions 0
+maximality_pairs 8
+combinable_pairs 0
+exit_code: 0
+
+[66/112] python3 priority409_block_internal_check.py
+priority409-block-internal.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-block-vertex-deletion.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-block-maximality.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-block-internal-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[67/112] python3 priority409_block_membership.py
+blocks 18
+vertices 412
+vertices_in_1_block 404
+vertices_in_2_blocks 8
+vertices_in_3_or_more_blocks 0
+articulations 8
+shared_vertices_are_articulations 8
+block_pairs 153
+pairs_sharing_non_articulation 0
+edges 410
+edges_in_1_block 410
+edges_not_contained 0
+exit_code: 0
+
+[68/112] python3 priority409_block_membership_check.py
+priority409-block-vertex-membership.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-block-pair-sharing.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-block-edge-membership.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-block-membership-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[69/112] python3 priority409_obj_face_mapping.py
+obj_faces 37574
+v169_face_ids 412
+graph_vertices 412
+vertices_out_of_obj_range 0
+vertices_missing_from_v169 0
+v169_ids_out_of_obj_range 0
+duplicate_vertices 0
+edges 410
+edges_with_endpoint_out_of_range 0
+blocks 18
+articulations 8
+block_pairs 153
+exit_code: 0
+
+[70/112] python3 priority409_obj_face_mapping_check.py
+priority409-obj-vertex-mapping.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-obj-edge-mapping.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-obj-mapping-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[71/112] python3 priority409_obj_face_records.py
+obj_vertices 19125
+obj_faces 37574
+checked_faces 412
+syntax_errors 0
+indices_out_of_range 0
+faces_with_duplicate_index 0
+edges 410
+edge_endpoints_not_in_checked_faces 0
+blocks 18
+articulations 8
+block_pairs 153
+exit_code: 0
+
+[72/112] python3 priority409_obj_face_records_check.py
+priority409-obj-face-records.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-obj-face-records-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[73/112] python3 priority409_vertex_records.py
+obj_vertices 19125
+checked_faces 412
+vertex_references 1236
+bad_records 0
+unique_referenced_vertices 418
+blocks 18
+articulations 8
+block_pairs 153
+edges 410
+exit_code: 0
+
+[74/112] python3 priority409_vertex_records_check.py
+priority409-vertex-record-mapping.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-vertex-record-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[75/112] python3 priority409_vertex_frequency.py
+checked_faces 412
+vertex_references 1236
+unique_vertices 418
+coord_variant_vertices 0
+scaled_variant_vertices 0
+duplicate_coord_groups 0
+duplicate_coord_vertices 0
+frequency_distribution 1:6;2:94;3:240;4:70;5:6;6:2
+blocks 18
+articulations 8
+block_pairs 153
+edges 410
+exit_code: 0
+
+[76/112] python3 priority409_vertex_frequency_check.py
+priority409-vertex-frequency.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-vertex-duplicate-coords.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-vertex-frequency-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[77/112] python3 priority409_local_structure.py
+checked_faces 412
+unique_vertices 418
+local_edges 826
+edge_face_count_distribution 1:416;2:410
+edges_outside_target 0
+link_kind_distribution closed:2;open:416
+blocks 18
+articulations 8
+block_pairs 153
+edges 410
+exit_code: 0
+
+[78/112] python3 priority409_local_structure_check.py
+priority409-local-edges.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-local-structure.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-local-structure-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[79/112] python3 priority409_local_shape.py
+checked_faces 412
+unique_vertices 418
+link_kind_distribution closed:2;open:416
+shape_distribution closed-e0-b0:2;open-e2-b0:416
+vertices_with_multi_edges 0
+max_degree_overall 2
+blocks 18
+articulations 8
+block_pairs 153
+edges 410
+exit_code: 0
+
+[80/112] python3 priority409_local_shape_check.py
+priority409-local-shape.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-local-shape-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[81/112] python3 priority409_local_path.py
+checked_faces 412
+unique_vertices 418
+link_kind_distribution closed:2;open:416
+duplicate_vertices_total 0
+duplicate_edges_total 0
+not_covering 0
+closed_start_equals_end 2
+blocks 18
+articulations 8
+block_pairs 153
+edges 410
+exit_code: 0
+
+[82/112] python3 priority409_local_path_check.py
+priority409-local-path.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-local-path-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[83/112] python3 priority409_face_transitions.py
+checked_faces 412
+unique_vertices 418
+transitions 820
+closing_transitions 2
+shared_edge_missing 0
+repeated_face_pairs 410
+blocks 18
+articulations 8
+block_pairs 153
+edges 410
+exit_code: 0
+
+[84/112] python3 priority409_face_transitions_check.py
+priority409-face-transitions.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-face-transitions-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[85/112] python3 priority409_shared_edge_occurrences.py
+checked_faces 412
+unique_shared_edges 410
+transitions 820
+checked_count_distribution 2:410
+all_count_distribution 2:410
+direction_relation_distribution opposite:410
+blocks 18
+articulations 8
+block_pairs 153
+edges 410
+exit_code: 0
+
+[86/112] python3 priority409_shared_edge_occurrences_check.py
+priority409-shared-edge-occurrences.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-shared-edge-occurrences-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[87/112] python3 priority409_orientation_consistency.py
+checked_faces 412
+shared_edges 410
+components 10
+propagated_faces 412
+conflicts 0
+parity_distribution 0:412
+result consistent
+blocks 18
+articulations 8
+block_pairs 153
+edges 410
+component_rows [{'component': 1, 'faces': 66, 'shared_edges': 66, 'propagated_faces': 66, 'conflicts': 0}, {'component': 2, 'faces': 66, 'shared_edges': 66, 'propagated_faces': 66, 'conflicts': 0}, {'component': 3, 'faces': 116, 'shared_edges': 116, 'propagated_faces': 116, 'conflicts': 0}, {'component': 4, 'faces': 114, 'shared_edges': 114, 'propagated_faces': 114, 'conflicts': 0}, {'component': 5, 'faces': 6, 'shared_edges': 6, 'propagated_faces': 6, 'conflicts': 0}, {'component': 6, 'faces': 6, 'shared_edges': 6, 'propagated_faces': 6, 'conflicts': 0}, {'component': 7, 'faces': 14, 'shared_edges': 14, 'propagated_faces': 14, 'conflicts': 0}, {'component': 8, 'faces': 14, 'shared_edges': 14, 'propagated_faces': 14, 'conflicts': 0}, {'component': 9, 'faces': 5, 'shared_edges': 4, 'propagated_faces': 5, 'conflicts': 0}, {'component': 10, 'faces': 5, 'shared_edges': 4, 'propagated_faces': 5, 'conflicts': 0}]
+exit_code: 0
+
+[88/112] python3 priority409_orientation_consistency_check.py
+priority409-orientation-faces.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-orientation-components.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-orientation-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[89/112] python3 priority409_boundary_edges.py
+checked_faces 412
+shared_edges 410
+boundary_occurrences 416
+unique_boundary_edges 416
+checked_count_distribution 1:416
+all_count_distribution 2:416
+boundary_vertices 416
+vertex_degree_distribution 2:416
+blocks 18
+articulations 8
+block_pairs 153
+edges 410
+exit_code: 0
+
+[90/112] python3 priority409_boundary_edges_check.py
+priority409-boundary-edges.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-boundary-edges-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[91/112] python3 priority409_boundary_components.py
+boundary_edges 416
+boundary_vertices 416
+components 16
+component_edge_counts 33;33;33;33;57;59;57;57;6;6;10;4;10;4;7;7
+component_vertex_counts 33;33;33;33;57;59;57;57;6;6;10;4;10;4;7;7
+degree_distribution 2:416
+blocks 18
+articulations 8
+block_pairs 153
+edges 410
+exit_code: 0
+
+[92/112] python3 priority409_boundary_components_check.py
+priority409-boundary-components.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-boundary-edge-components.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-boundary-components-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[93/112] python3 priority409_boundary_direction.py
+boundary_edges 416
+boundary_vertices 416
+components 16
+direction_state_distribution balanced_1_1:416
+closed_components 16
+unordered_edges 0
+blocks 18
+articulations 8
+block_pairs 153
+edges 410
+exit_code: 0
+
+[94/112] python3 priority409_boundary_direction_check.py
+priority409-boundary-direction-vertices.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-boundary-direction-order.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-boundary-direction-components.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-boundary-direction-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[95/112] python3 priority409_boundary_face_components.py
+boundary_edges 416
+boundary_vertices 416
+boundary_components 16
+face_components 10
+boundary_components_spanning_multiple_face_components 0
+face_components_with_multiple_boundary_components 6
+blocks 18
+articulations 8
+block_pairs 153
+edges 410
+exit_code: 0
+
+[96/112] python3 priority409_boundary_face_components_check.py
+priority409-boundary-face-component-edges.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-boundary-component-face-breakdown.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-face-component-boundary-breakdown.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-boundary-face-components-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[97/112] python3 priority409_face_component_boundary_direction.py
+boundary_edges 416
+boundary_vertices 416
+boundary_components 16
+face_components 10
+directed_cycles 16
+face_component_vertex_rows 416
+blocks 18
+articulations 8
+block_pairs 153
+edges 410
+exit_code: 0
+
+[98/112] python3 priority409_face_component_boundary_direction_check.py
+priority409-face-component-boundary-direction-edges.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-face-component-boundary-direction-vertices.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-face-component-boundary-direction-components.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-face-component-boundary-direction-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[99/112] python3 priority409_directed_cycle_face_components.py
+boundary_edges 416
+boundary_vertices 416
+directed_cycles 16
+boundary_components 16
+face_components 10
+cycle_edge_rows 416
+cycle_vertex_rows 416
+blocks 18
+articulations 8
+block_pairs 153
+edges 410
+exit_code: 0
+
+[100/112] python3 priority409_directed_cycle_face_components_check.py
+priority409-directed-cycle-edges.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-directed-cycle-vertices.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-directed-cycles.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-directed-cycle-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[101/112] python3 priority409_cycle_face_membership.py
+boundary_edges 416
+directed_cycles 16
+checked_faces_with_boundary_edges 410
+faces_in_multiple_cycles 0
+face_components 10
+cycle_face_rows 16
+face_rows 410
+blocks 18
+articulations 8
+block_pairs 153
+edges 410
+exit_code: 0
+
+[102/112] python3 priority409_cycle_face_membership_check.py
+priority409-cycle-face-edges.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-cycle-face-membership.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-checked-face-cycle-membership.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-face-component-cycle-faces.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-cycle-face-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[103/112] python3 priority409_face_edge_composition.py
+checked_faces 412
+edge_occurrences 1236
+boundary_edge_occurrences 416
+shared_edge_occurrences 820
+faces_with_0_boundary_edges 2
+faces_with_1_boundary_edge 404
+faces_with_2_boundary_edges 6
+faces_with_3_boundary_edges 0
+blocks 18
+articulations 8
+block_pairs 153
+edges 410
+exit_code: 0
+
+[104/112] python3 priority409_face_edge_composition_check.py
+priority409-face-edge-composition-edges.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-face-edge-composition-faces.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-face-edge-composition-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[105/112] python3 priority409_vertex_edge_degrees.py
+boundary_edges 416
+shared_edges 410
+vertices 418
+boundary_degree_sum 832
+shared_degree_sum 820
+total_degree_sum 1652
+boundary_degree_distribution 0:2;2:416
+shared_degree_distribution 0:6;1:94;2:240;3:70;4:6;6:2
+total_degree_distribution 2:6;3:94;4:240;5:70;6:8
+blocks 18
+articulations 8
+block_pairs 153
+edges 410
+exit_code: 0
+
+[106/112] python3 priority409_vertex_edge_degrees_check.py
+priority409-vertex-edge-degree-edges.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-vertex-edge-degrees.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-vertex-edge-degree-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+[107/112] python3 priority409_vertex_cycle_component.py
+vertices=418 cycles=16 components=10
+exit_code: 0
+
+[108/112] python3 priority409_vertex_cycle_component_check.py
+priority409-vertex-cycle-component.csv: missing=0 extra=0 mismatches=0 duplicates=0
+priority409-vertex-cycle-summary.csv: missing=0 extra=0 mismatches=0 duplicates=0
+priority409-vertex-component-cross.csv: missing=0 extra=0 mismatches=0 duplicates=0
+priority409-vertex-cycle-component-summary.csv: missing=0 extra=0 mismatches=0 duplicates=0
+MATCH
+exit_code: 0
+
+[109/112] python3 priority409_component_membership.py
+components=10 faces=412 vertices=418 edges=826
+exit_code: 0
+
+[110/112] python3 priority409_component_membership_check.py
+priority409-component-faces.csv: missing=0 extra=0 mismatches=0 duplicates=0
+priority409-component-vertices.csv: missing=0 extra=0 mismatches=0 duplicates=0
+priority409-component-edges.csv: missing=0 extra=0 mismatches=0 duplicates=0
+priority409-component-membership.csv: missing=0 extra=0 mismatches=0 duplicates=0
+priority409-component-membership-summary.csv: missing=0 extra=0 mismatches=0 duplicates=0
+MATCH
+exit_code: 0
+
+[111/112] python3 priority409_component_euler.py
+components=10 euler=4
+exit_code: 0
+
+[112/112] python3 priority409_component_euler_check.py
+priority409-component-euler.csv: missing=0 extra=0 mismatches=0 duplicates=0
+priority409-component-euler-summary.csv: missing=0 extra=0 mismatches=0 duplicates=0
+MATCH
+exit_code: 0
