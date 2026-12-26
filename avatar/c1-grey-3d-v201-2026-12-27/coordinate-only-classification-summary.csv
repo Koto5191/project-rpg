@@ -1,0 +1,16 @@
+metric,value
+coordinate_only_pairs,47536
+point_only,47536
+segment_overlap,0
+area_overlap,0
+unresolved,0
+segment_segment,11720
+segment_triangle,12048
+triangle_segment,12048
+triangle_triangle,11720
+main_main,0
+main_nonmain,0
+nonmain_main,0
+nonmain_nonmain,47536
+coplanar_or_collinear,0
+not_coplanar_or_collinear,47536
