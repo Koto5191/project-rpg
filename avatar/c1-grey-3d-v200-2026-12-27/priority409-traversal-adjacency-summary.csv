@@ -1,0 +1,6 @@
+component_index,component_pair,segments,adjacencies,is_cycle,relations
+1,foot_a_leg_a,184,184,true,shared_faces_1_shared_vertices_5_shared_edges_4:184
+2,face_face,20,20,true,shared_faces_1_shared_vertices_5_shared_edges_4:20
+3,face_face,5,4,false,shared_faces_0_shared_vertices_4_shared_edges_2:4
+4,foot_b_leg_b,180,180,true,shared_faces_1_shared_vertices_5_shared_edges_4:180
+5,face_face,20,20,true,shared_faces_1_shared_vertices_5_shared_edges_4:20

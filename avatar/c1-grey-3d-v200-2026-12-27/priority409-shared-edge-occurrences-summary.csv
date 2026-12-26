@@ -1,0 +1,11 @@
+item,value
+checked_faces,412
+unique_shared_edges,410
+transitions,820
+checked_count_distribution,2:410
+all_count_distribution,2:410
+direction_relation_distribution,opposite:410
+blocks,18
+articulations,8
+block_pairs,153
+edges,410

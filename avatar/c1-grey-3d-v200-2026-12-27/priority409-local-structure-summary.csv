@@ -1,0 +1,11 @@
+item,value
+checked_faces,412
+unique_vertices,418
+local_edges,826
+edge_face_count_distribution,1:416;2:410
+edges_outside_target,0
+link_kind_distribution,closed:2;open:416
+blocks,18
+articulations,8
+block_pairs,153
+edges,410

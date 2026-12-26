@@ -1,0 +1,14 @@
+metric,value
+boundary_edges,416
+shared_edges,410
+vertices,418
+boundary_degree_sum,832
+shared_degree_sum,820
+total_degree_sum,1652
+boundary_degree_distribution,0:2;2:416
+shared_degree_distribution,0:6;1:94;2:240;3:70;4:6;6:2
+total_degree_distribution,2:6;3:94;4:240;5:70;6:8
+blocks,18
+articulations,8
+block_pairs,153
+edges,410

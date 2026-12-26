@@ -1,0 +1,12 @@
+item,value
+obj_vertices,19125
+obj_faces,37574
+checked_faces,412
+syntax_errors,0
+indices_out_of_range,0
+faces_with_duplicate_index,0
+edges,410
+edge_endpoints_not_in_checked_faces,0
+blocks,18
+articulations,8
+block_pairs,153
