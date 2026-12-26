@@ -1,0 +1,2 @@
+adjacency_points,edge_hits,face_pair_rows,four_point_face_pair_rows,repeated_faces,relation_counts
+408,412,428,24,408,disjoint:16;shared_edge:412

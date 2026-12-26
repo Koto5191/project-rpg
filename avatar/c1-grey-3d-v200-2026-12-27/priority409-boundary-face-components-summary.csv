@@ -1,0 +1,11 @@
+item,value
+boundary_edges,416
+boundary_vertices,416
+boundary_components,16
+face_components,10
+boundary_components_spanning_multiple_face_components,0
+face_components_with_multiple_boundary_components,6
+blocks,18
+articulations,8
+block_pairs,153
+edges,410
