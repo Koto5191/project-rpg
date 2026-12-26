@@ -1,0 +1,9 @@
+shared_articulation,block_a,block_b,combined_vertices,combined_edges,edges_between_blocks,components_after_shared_removal,largest_component_vertices,combinable
+29864,3,4,115,115,0,2,113,no
+29958,3,5,115,115,0,2,113,no
+37398,11,12,3,2,0,2,1,no
+37399,11,13,3,2,0,2,1,no
+37413,12,14,3,2,0,2,1,no
+37420,15,16,3,2,0,2,1,no
+37421,16,17,3,2,0,2,1,no
+37422,17,18,3,2,0,2,1,no
