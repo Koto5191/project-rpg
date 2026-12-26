@@ -1,0 +1,11 @@
+component,nodes,edges,block_nodes,articulation_nodes,node_list,degree_distribution,diameter,diameter_pairs,connected,has_cycle,nodes_minus_edges,unique_simple_paths,is_tree
+1,1,0,1,0,B1,0:1,0,B1-B1,yes,no,1,yes,yes
+2,1,0,1,0,B2,0:1,0,B2-B2,yes,no,1,yes,yes
+3,5,4,3,2,A29864;A29958;B3;B4;B5,1:2;2:3,4,B4-B5,yes,no,1,yes,yes
+4,1,0,1,0,B6,0:1,0,B6-B6,yes,no,1,yes,yes
+5,1,0,1,0,B7,0:1,0,B7-B7,yes,no,1,yes,yes
+6,1,0,1,0,B8,0:1,0,B8-B8,yes,no,1,yes,yes
+7,1,0,1,0,B9,0:1,0,B9-B9,yes,no,1,yes,yes
+8,1,0,1,0,B10,0:1,0,B10-B10,yes,no,1,yes,yes
+9,7,6,4,3,A37398;A37399;A37413;B11;B12;B13;B14,1:2;2:5,6,B13-B14,yes,no,1,yes,yes
+10,7,6,4,3,A37420;A37421;A37422;B15;B16;B17;B18,1:2;2:5,6,B15-B18,yes,no,1,yes,yes
